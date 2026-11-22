@@ -14,12 +14,7 @@ Video Link: https://drive.google.com/file/d/1qbQXtNmHHapoGJxQmFBrxkbwxZpjS8Vf/vi
 - Provider-based cart, favorites and theme state
 - Local theme preference using `SharedPreferencesAsync`
 
-## Important scope notes
-- Login and registration are demo-only; no real authentication or account storage is connected.
-- Restaurant and menu data are sample in-memory data.
-- Cart and favorites are in-memory for this starter.
-- Checkout, real payments, order history, notifications, review submission and restaurant administration are not implemented here; they remain later-phase work.
-- This is a starter implementation, not a copy of an existing project repository. Review and merge it into your actual repository as appropriate.
+
 
 ## Run it
 1. Install Flutter and confirm `flutter doctor` reports a working setup.
