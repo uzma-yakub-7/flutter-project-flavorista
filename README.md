@@ -2,6 +2,8 @@
 
 This folder contains a new Phase 1 starter implementation based on the uploaded Flavorista project plan and the Phase 1 submission instructions.
 
+Video Link: https://drive.google.com/file/d/1qbQXtNmHHapoGJxQmFBrxkbwxZpjS8Vf/view?usp=drive_link
+
 ## Included in this scaffold
 - Flutter app entry point and theme setup
 - Welcome, login and registration screens
