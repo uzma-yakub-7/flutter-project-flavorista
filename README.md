@@ -42,12 +42,5 @@ Video Link: https://drive.google.com/file/d/1qbQXtNmHHapoGJxQmFBrxkbwxZpjS8Vf/vi
    flutter analyze
    ```
 
-## Suggested GitHub submission steps
-1. Create a **private** GitHub repository.
-2. Add this project folder to the repository and push the code.
-3. Invite `developer.ziakhan@gmail.com` as a repository collaborator.
-4. Record a short demo showing the welcome screen, login/register validation, bottom navigation, restaurant details, adding items to cart, cart quantity controls and theme switching.
-5. Submit the repository link, the 2–3 sentence summary and the demo video link as instructed by your course.
 
-## Source alignment
-The screen and feature scope follows the uploaded *Flavorista Project Plan* (especially Sections 5–17 and Phase 1 in Section 17). The submission checklist follows *1st Phase Code Submission Instructions*.
+
