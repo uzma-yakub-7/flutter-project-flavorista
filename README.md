@@ -1,7 +1,7 @@
 # Flavorista — Final Phase
 
 * **Flavorista Final Phase Updated README:** [README.md](flavorista-final-phase/README.md)
-* **Flavorista Final Phase Updated Summary:** [Summary (1).docx](flavorista-final-phase/Summary(1).md)
+* **Flavorista Final Phase Updated Summary:** [Summary (1).docx](flavorista-final-phase/Summary(1).docx)
 
 # Flavorista — Phase 1 Flutter Starter
 
