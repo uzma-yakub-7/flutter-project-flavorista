@@ -16,7 +16,7 @@ Flavorista is a Flutter restaurant and menu management application built to demo
 
 ## Setup and Run Commands
 
-1. Extract `flavorista_full_project.zip` and open the `flavorista` folder in Visual Studio Code.
+1. Extract `flavorista.zip` and open the `flavorista` folder in Visual Studio Code.
 2. Open a terminal in VS Code and run:
 
 ```powershell
