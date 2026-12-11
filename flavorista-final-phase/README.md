@@ -2,11 +2,6 @@
 
 Flavorista is a Flutter restaurant and menu management application built to demonstrate screen navigation, form validation, Provider state management, SharedPreferences local storage, and reusable UI widgets across mobile and web views. It lets users browse restaurants, filter dishes by category or search keyword, adjust cart quantities, validate discount coupons, place orders, manage favorites, submit reviews, read notifications, update profile details, and switch between light and dark themes.
 
-## Similar vs. Dissimilar README Research
-
-Similar Flutter food ordering and restaurant repositories typically document setup commands (`flutter pub get`, `flutter run`), app structure under `lib/`, menu filtering, cart and checkout flows, and light or dark theming.
-
-Dissimilar production food delivery repositories often focus on remote REST or GraphQL APIs, Firebase authentication, live courier maps, real payment gateways, or backend server deployment, whereas Flavorista uses local mock data (`MockDataService`), `Provider` classes (`ChangeNotifier`), and `SharedPreferences` local persistence.
 
 ## Project Structure
 
