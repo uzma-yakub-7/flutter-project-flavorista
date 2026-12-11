@@ -1,3 +1,7 @@
+# Flavorista — Final Phase
+
+* **Flavorista Final Phase README:** [README.md](flavorista-final-phase/README.md)
+
 # Flavorista — Phase 1 Flutter Starter
 
 This folder contains a new Phase 1 starter implementation based on the uploaded Flavorista project plan and the Phase 1 submission instructions.
