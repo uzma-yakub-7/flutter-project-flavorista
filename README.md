@@ -2,7 +2,7 @@
 
 * **Flavorista Final Phase Updated README:** [README.md](flavorista-final-phase/README.md)
 * **Flavorista Final Phase Updated Summary:** [Summary (1).docx](flavorista-final-phase/Summary(1).docx)
-* **Flavorista Final Phase Updated SRS:** <a href="flavorista-final-phase/Flavorista_SRS.docx">Flavorista_SRS.docx</a> | <a href="https://shorturl.at/8aUjL" target="_blank" rel="noopener noreferrer">View Online SRS</a>
+* **Flavorista Final Phase Updated SRS:** [Flavorista_SRS.docx](flavorista-final-phase/Flavorista_SRS.docx) | [View Online SRS](https://shorturl.at/8aUjL) *(Middle-click or Ctrl+Click to open in a new tab)*
 * **Flavorista Final Phase Video Link:** https://drive.google.com/file/d/1fmCa_1nsq1kN3NREu1kmV2vChhZhuryv/view?usp=drive_link
 * 
 * ![Flavorista Logo](flavorista-final-phase/flavorista-logo.png)
