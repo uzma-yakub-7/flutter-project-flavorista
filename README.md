@@ -5,7 +5,7 @@
 * **Flavorista Final Phase Updated SRS:** [Flavorista_SRS.docx](flavorista-final-phase/Flavorista_SRS.docx) | [View Online SRS](https://shorturl.at/8aUjL) *(Middle-click or Ctrl+Click to open in a new tab)*
 * **Flavorista Workflow:** [Flavorista_Workflow.md](flavorista-final-phase/Flavorista_Workflow.md)
 * **Flavorista Final Phase Video Link:** https://drive.google.com/file/d/1fmCa_1nsq1kN3NREu1kmV2vChhZhuryv/view?usp=drive_link
-* 
+* **Flavorista Logo:**
 * ![Flavorista Logo](flavorista-final-phase/flavorista-logo.jpg)
 
 # Flavorista — Phase 1 Flutter Starter
